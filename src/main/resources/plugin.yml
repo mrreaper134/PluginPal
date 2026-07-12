@@ -1,0 +1,21 @@
+name: CustomBossSystem
+main: com.customboss.CustomBossPlugin
+version: 1.0.0
+api-version: 1.20
+author: YourName
+description: Create fully configurable custom bosses (mob type, health, damage, effects, weapons, armor, name) via GUI or commands.
+
+commands:
+  customboss:
+    description: Manage and spawn custom bosses
+    usage: /<command> help
+    aliases: [cboss, bossmaker, bm]
+    permission: customboss.admin
+
+permissions:
+  customboss.admin:
+    description: Full access to Custom Boss System
+    default: op
+  customboss.spawn:
+    description: Allows spawning custom bosses
+    default: op

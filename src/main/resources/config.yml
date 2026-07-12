@@ -1,0 +1,17 @@
+# CustomBossSystem configuration
+
+# Default boss bar color used for newly created bosses.
+# Options: PINK, BLUE, RED, GREEN, YELLOW, PURPLE, WHITE
+default-bar-color: RED
+
+# Whether newly spawned bosses glow by default
+default-glowing: true
+
+# Broadcast a message to the server when a custom boss spawns
+broadcast-on-spawn: true
+
+# Broadcast a message to the server when a custom boss dies
+broadcast-on-death: true
+
+# Prevent custom bosses from despawning naturally
+prevent-despawn: true
