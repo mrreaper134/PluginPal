@@ -1,0 +1,19 @@
+name: CustomBossPlugin
+version: '${project.version}'
+main: com.customboss.CustomBossPlugin
+api-version: '1.20'
+author: Claude
+description: Fully configurable custom boss system with GUI, loot, economy rewards and scheduled spawns.
+softdepend: [Vault]
+
+commands:
+  customboss:
+    aliases: [cb, bossgui]
+    description: Manage custom bosses
+    usage: /customboss [create|delete|spawn|setloc|list|reload|gui] [id]
+    permission: customboss.admin
+
+permissions:
+  customboss.admin:
+    description: Full access to custom boss commands and GUI
+    default: op
