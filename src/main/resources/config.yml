@@ -1,0 +1,142 @@
+# =========================================================
+#  LootDrops configuration
+#  Most of this can also be edited in-game with /lootdrops gui
+# =========================================================
+
+settings:
+  # Worlds crates are allowed to spawn in
+  worlds:
+    - world
+
+  # A new random time (in seconds, between these two values) is rolled after every spawn
+  min-interval-seconds: 300
+  max-interval-seconds: 1200
+
+  # How many crates spawn at once each cycle
+  min-crates-per-drop: 1
+  max-crates-per-drop: 2
+
+  # Safety cap so the world doesn't get flooded with crates
+  max-active-crates: 15
+
+  # Crates are removed automatically after this many minutes if nobody opens them. 0 = never expire
+  crate-lifetime-minutes: 30
+
+  # Crates spawn within this radius (blocks) of each world's spawn point
+  spawn-radius: 750
+
+  # Block used to represent a crate in the world
+  crate-block: CHEST
+
+  # Whether to show ambient particles above crates
+  particle-enabled: true
+  particle-effect: TOTEM
+
+  # Sound played when a crate is opened
+  open-sound: ENTITY_PLAYER_LEVELUP
+
+  broadcast-spawn: true
+  broadcast-open: true
+
+messages:
+  prefix: "&6&lLootDrops &8» &r"
+  crate-spawned: "&aA loot crate has spawned in &e{world} &aat &e{x}, {y}, {z}&a!"
+  crate-opened: "&e{player} &aopened a &6{crate} &acrate and received &e{item}&a!"
+  crate-not-found: "&cUnknown crate type: &e{id}"
+  reload-success: "&aConfiguration reloaded."
+  no-permission: "&cYou do not have permission to do that."
+  need-key: "&cYou need a &e{key} &cto open this crate."
+  crate-list-empty: "&7There are no active crates right now."
+  forced-spawn: "&aForce-spawned &e{count} &acrate(s)."
+
+# Example crate types. Edit these here, or manage them entirely via /lootdrops gui
+crates:
+  common:
+    display-name: "&7Common Crate"
+    icon: CHEST
+    weight: 60
+    key-required: false
+    key-material: TRIPWIRE_HOOK
+    min-items: 2
+    max-items: 4
+    loot:
+      - material: IRON_INGOT
+        min-amount: 1
+        max-amount: 4
+        weight: 30
+      - material: BREAD
+        min-amount: 2
+        max-amount: 6
+        weight: 30
+      - material: ARROW
+        min-amount: 4
+        max-amount: 12
+        weight: 25
+      - material: GOLD_NUGGET
+        min-amount: 2
+        max-amount: 8
+        weight: 20
+      - material: EXPERIENCE_BOTTLE
+        min-amount: 1
+        max-amount: 3
+        weight: 15
+
+  rare:
+    display-name: "&bRare Crate"
+    icon: TRAPPED_CHEST
+    weight: 30
+    key-required: false
+    key-material: TRIPWIRE_HOOK
+    min-items: 2
+    max-items: 4
+    loot:
+      - material: DIAMOND
+        min-amount: 1
+        max-amount: 3
+        weight: 20
+      - material: GOLDEN_APPLE
+        min-amount: 1
+        max-amount: 2
+        weight: 15
+      - material: ENDER_PEARL
+        min-amount: 1
+        max-amount: 4
+        weight: 25
+      - material: EMERALD
+        min-amount: 2
+        max-amount: 6
+        weight: 25
+      - material: IRON_BLOCK
+        min-amount: 1
+        max-amount: 2
+        weight: 15
+
+  legendary:
+    display-name: "&6&lLegendary Crate"
+    icon: ENDER_CHEST
+    weight: 10
+    key-required: true
+    key-material: TRIPWIRE_HOOK
+    min-items: 1
+    max-items: 3
+    loot:
+      - material: NETHERITE_INGOT
+        min-amount: 1
+        max-amount: 1
+        weight: 10
+      - material: DIAMOND_BLOCK
+        min-amount: 1
+        max-amount: 2
+        weight: 20
+      - material: ENCHANTED_GOLDEN_APPLE
+        min-amount: 1
+        max-amount: 1
+        weight: 10
+      - material: NETHER_STAR
+        min-amount: 1
+        max-amount: 1
+        weight: 5
+      - material: TOTEM_OF_UNDYING
+        min-amount: 1
+        max-amount: 1
+        weight: 15

@@ -1,0 +1,24 @@
+name: LootDrops
+version: '1.0.0'
+main: com.lootdrops.LootDropsPlugin
+api-version: '1.20'
+author: Claude
+description: Random loot crate drops around the world with configurable loot and a GUI.
+folia-supported: false
+
+commands:
+  lootdrops:
+    aliases: [ld, crates, lootcrate]
+    description: Manage the LootDrops plugin
+    usage: /<command> help
+
+permissions:
+  lootdrops.admin:
+    description: Full admin access to LootDrops (config, gui, spawning)
+    default: op
+  lootdrops.open:
+    description: Allows opening loot crates found in the world
+    default: true
+  lootdrops.notify:
+    description: Receive spawn notifications even if broadcast is disabled
+    default: op
