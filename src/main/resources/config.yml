@@ -1,0 +1,202 @@
+# =====================================================
+#  Anti-Inflation Shop - Configuration
+# =====================================================
+# Pricing model:
+#   currentPrice = basePrice * priceModifier
+#   sellPrice    = currentPrice * sellMargin
+#
+#   Every BUY (player buys from shop, supply drops):
+#       priceModifier *= (1 + fluctuationRate)   [per unit, compounded]
+#       stock -= amount
+#
+#   Every SELL (player sells to shop, supply rises):
+#       priceModifier *= (1 - fluctuationRate)   [per unit, compounded]
+#       stock += amount
+#
+#   priceModifier is always clamped between min-modifier and max-modifier
+#   so prices can never runaway to zero or infinity.
+#
+#   Additionally, priceModifier slowly decays back toward 1.0 over time
+#   (see decay-interval-minutes / decay-rate) to simulate the market
+#   correcting itself, which is the core "anti-inflation" mechanic.
+# =====================================================
+
+settings:
+  currency-symbol: "$"
+  min-modifier: 0.25      # price can never drop below 25% of base price
+  max-modifier: 4.0       # price can never exceed 400% of base price
+  decay-interval-minutes: 10
+  decay-rate: 0.02        # each interval, modifier moves 2% closer to 1.0
+  gui-title: "&2&lAnti-Inflation Shop"
+  admin-gui-title: "&4&lShop Admin Panel"
+
+items:
+  STONE:
+    display-name: "&7Stone"
+    material: STONE
+    base-price: 1.0
+    price-modifier: 1.0
+    stock: 640
+    max-stock: 640
+    fluctuation-rate: 0.01
+    sell-margin: 0.75
+
+  OAK_LOG:
+    display-name: "&6Oak Log"
+    material: OAK_LOG
+    base-price: 4.0
+    price-modifier: 1.0
+    stock: 384
+    max-stock: 384
+    fluctuation-rate: 0.015
+    sell-margin: 0.75
+
+  COAL:
+    display-name: "&8Coal"
+    material: COAL
+    base-price: 3.0
+    price-modifier: 1.0
+    stock: 320
+    max-stock: 320
+    fluctuation-rate: 0.02
+    sell-margin: 0.7
+
+  IRON_INGOT:
+    display-name: "&fIron Ingot"
+    material: IRON_INGOT
+    base-price: 12.0
+    price-modifier: 1.0
+    stock: 256
+    max-stock: 256
+    fluctuation-rate: 0.02
+    sell-margin: 0.7
+
+  GOLD_INGOT:
+    display-name: "&eGold Ingot"
+    material: GOLD_INGOT
+    base-price: 20.0
+    price-modifier: 1.0
+    stock: 192
+    max-stock: 192
+    fluctuation-rate: 0.025
+    sell-margin: 0.65
+
+  DIAMOND:
+    display-name: "&bDiamond"
+    material: DIAMOND
+    base-price: 90.0
+    price-modifier: 1.0
+    stock: 64
+    max-stock: 64
+    fluctuation-rate: 0.04
+    sell-margin: 0.6
+
+  EMERALD:
+    display-name: "&aEmerald"
+    material: EMERALD
+    base-price: 75.0
+    price-modifier: 1.0
+    stock: 64
+    max-stock: 64
+    fluctuation-rate: 0.04
+    sell-margin: 0.6
+
+  NETHERITE_SCRAP:
+    display-name: "&cNetherite Scrap"
+    material: NETHERITE_SCRAP
+    base-price: 400.0
+    price-modifier: 1.0
+    stock: 16
+    max-stock: 16
+    fluctuation-rate: 0.06
+    sell-margin: 0.55
+
+  STRING:
+    display-name: "&fString"
+    material: STRING
+    base-price: 2.0
+    price-modifier: 1.0
+    stock: 256
+    max-stock: 256
+    fluctuation-rate: 0.015
+    sell-margin: 0.75
+
+  LEATHER:
+    display-name: "&6Leather"
+    material: LEATHER
+    base-price: 5.0
+    price-modifier: 1.0
+    stock: 192
+    max-stock: 192
+    fluctuation-rate: 0.02
+    sell-margin: 0.7
+
+  WHEAT:
+    display-name: "&eWheat"
+    material: WHEAT
+    base-price: 2.5
+    price-modifier: 1.0
+    stock: 320
+    max-stock: 320
+    fluctuation-rate: 0.015
+    sell-margin: 0.75
+
+  COOKED_BEEF:
+    display-name: "&cCooked Beef"
+    material: COOKED_BEEF
+    base-price: 6.0
+    price-modifier: 1.0
+    stock: 192
+    max-stock: 192
+    fluctuation-rate: 0.02
+    sell-margin: 0.7
+
+  APPLE:
+    display-name: "&4Apple"
+    material: APPLE
+    base-price: 4.0
+    price-modifier: 1.0
+    stock: 192
+    max-stock: 192
+    fluctuation-rate: 0.02
+    sell-margin: 0.7
+
+  ENDER_PEARL:
+    display-name: "&5Ender Pearl"
+    material: ENDER_PEARL
+    base-price: 40.0
+    price-modifier: 1.0
+    stock: 64
+    max-stock: 64
+    fluctuation-rate: 0.035
+    sell-margin: 0.6
+
+  GLASS:
+    display-name: "&bGlass"
+    material: GLASS
+    base-price: 1.5
+    price-modifier: 1.0
+    stock: 320
+    max-stock: 320
+    fluctuation-rate: 0.01
+    sell-margin: 0.75
+
+  BONE:
+    display-name: "&fBone"
+    material: BONE
+    base-price: 2.0
+    price-modifier: 1.0
+    stock: 256
+    max-stock: 256
+    fluctuation-rate: 0.015
+    sell-margin: 0.75
+
+  GUNPOWDER:
+    display-name: "&7Gunpowder"
+    material: GUNPOWDER
+    base-price: 8.0
+    price-modifier: 1.0
+    stock: 128
+    max-stock: 128
+    fluctuation-rate: 0.03
+    sell-margin: 0.65
