@@ -1,0 +1,23 @@
+name: AntiInflationShop
+version: 1.0-SNAPSHOT
+main: com.example.antiinflationshop.AntiInflationShop
+api-version: 1.21
+author: YourName
+softdepend:
+  - Vault
+permissions:
+  - antiinflationshop.admin
+description: A shop plugin with dynamic pricing and Vault integration.
+commands:
+  shop:
+    description: Opens the main shop GUI.
+    usage: /<command>
+    permission: antiinflationshop.use
+  shopreload:
+    description: Reloads the shop configuration.
+    usage: /<command>
+    permission: antiinflationshop.admin
+  shopsetprice:
+    description: Sets the base price for an item.
+    usage: /<command> <item> <price>
+    permission: antiinflationshop.admin
