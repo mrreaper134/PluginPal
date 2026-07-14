@@ -1,0 +1,22 @@
+name: AntiInflationShop
+version: '${project.version}'
+main: com.aishop.plugin.AntiInflationShop
+api-version: '1.20'
+depend: [Vault]
+author: ClaudeCodeGen
+description: A dynamic, anti-inflation player shop with live supply-based pricing.
+
+commands:
+  shop:
+    description: Open the Anti-Inflation Shop
+    usage: /shop [reload|setprice|setstock|setmaxstock|info]
+    permission: aishop.use
+    permission-message: You do not have permission to use the shop.
+
+permissions:
+  aishop.use:
+    description: Allows use of the /shop command and GUI
+    default: true
+  aishop.admin:
+    description: Allows access to shop admin commands and admin GUI
+    default: op
