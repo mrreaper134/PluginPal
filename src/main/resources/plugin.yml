@@ -1,0 +1,28 @@
+name: SmartShop
+version: ${project.version}
+main: im.manus.smartshop.SmartShop
+api-version: '1.20'
+author: Manus
+description: A production-ready Minecraft plugin for Paper 1.21.x with a balanced economy.
+depend: [Vault]
+commands:
+  shop:
+    description: Main command for SmartShop
+    usage: /<command>
+    aliases: [ss, smartshop]
+  sellgui:
+    description: Open the bulk sell interface
+    usage: /sellgui
+    aliases: [sell]
+permissions:
+  smartshop.*:
+    description: Wildcard permission for SmartShop
+    children:
+      smartshop.use: true
+      smartshop.admin: true
+  smartshop.use:
+    description: Allows using the shop
+    default: true
+  smartshop.admin:
+    description: Allows administrative access
+    default: op

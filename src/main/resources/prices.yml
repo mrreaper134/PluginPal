@@ -1,0 +1,169 @@
+items:
+  # Blocks
+  DIRT: { buy: 0.1, sell: 0.02, category: blocks }
+  GRASS_BLOCK: { buy: 0.2, sell: 0.05, category: blocks }
+  COBBLESTONE: { buy: 0.1, sell: 0.02, category: blocks }
+  STONE: { buy: 0.2, sell: 0.04, category: blocks }
+  SMOOTH_STONE: { buy: 0.3, sell: 0.06, category: blocks }
+  SAND: { buy: 0.2, sell: 0.04, category: blocks }
+  GRAVEL: { buy: 0.2, sell: 0.04, category: blocks }
+  OAK_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  SPRUCE_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  BIRCH_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  JUNGLE_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  ACACIA_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  DARK_OAK_LOG: { buy: 0.5, sell: 0.1, category: blocks }
+  GLASS: { buy: 0.4, sell: 0.08, category: blocks }
+  WHITE_WOOL: { buy: 0.5, sell: 0.1, category: blocks }
+  TERRACOTTA: { buy: 0.5, sell: 0.1, category: blocks }
+  BRICKS: { buy: 1.0, sell: 0.2, category: blocks }
+
+  # Decoration
+  TORCH: { buy: 0.2, sell: 0.04, category: decoration }
+  LANTERN: { buy: 2.0, sell: 0.4, category: decoration }
+  CANDLE: { buy: 1.0, sell: 0.2, category: decoration }
+  PAINTING: { buy: 5.0, sell: 1.0, category: decoration }
+  ITEM_FRAME: { buy: 5.0, sell: 1.0, category: decoration }
+  FLOWER_POT: { buy: 2.0, sell: 0.4, category: decoration }
+  OAK_SAPLING: { buy: 1.0, sell: 0.2, category: decoration }
+  SPRUCE_SAPLING: { buy: 1.0, sell: 0.2, category: decoration }
+  POPPY: { buy: 0.5, sell: 0.1, category: decoration }
+  DANDELION: { buy: 0.5, sell: 0.1, category: decoration }
+  OAK_LEAVES: { buy: 0.1, sell: 0.02, category: decoration }
+  BOOKSHELF: { buy: 10.0, sell: 2.0, category: decoration }
+
+  # Farming
+  WHEAT_SEEDS: { buy: 0.05, sell: 0.01, category: farming }
+  WHEAT: { buy: 0.2, sell: 0.05, category: farming }
+  CARROT: { buy: 0.2, sell: 0.05, category: farming }
+  POTATO: { buy: 0.2, sell: 0.05, category: farming }
+  BEETROOT: { buy: 0.2, sell: 0.05, category: farming }
+  MELON_SLICE: { buy: 0.1, sell: 0.02, category: farming }
+  PUMPKIN: { buy: 0.3, sell: 0.06, category: farming }
+  SUGAR_CANE: { buy: 0.2, sell: 0.04, category: farming }
+  BAMBOO: { buy: 0.1, sell: 0.02, category: farming }
+  KELP: { buy: 0.1, sell: 0.02, category: farming }
+  COCOA_BEANS: { buy: 0.5, sell: 0.1, category: farming }
+  NETHER_WART: { buy: 1.0, sell: 0.2, category: farming }
+
+  # Food
+  APPLE: { buy: 0.5, sell: 0.1, category: food }
+  BREAD: { buy: 0.6, sell: 0.12, category: food }
+  COOKED_BEEF: { buy: 1.5, sell: 0.3, category: food }
+  COOKED_PORKCHOP: { buy: 1.5, sell: 0.3, category: food }
+  COOKED_CHICKEN: { buy: 1.2, sell: 0.24, category: food }
+  COOKED_COD: { buy: 1.0, sell: 0.2, category: food }
+  COOKED_SALMON: { buy: 1.2, sell: 0.24, category: food }
+  GOLDEN_APPLE: { buy: 50.0, sell: 10.0, category: food }
+  GOLDEN_CARROT: { buy: 5.0, sell: 1.0, category: food }
+  COOKIE: { buy: 0.5, sell: 0.1, category: food }
+  PUMPKIN_PIE: { buy: 2.0, sell: 0.4, category: food }
+
+  # Mob Drops
+  ROTTEN_FLESH: { buy: 0.2, sell: 0.04, category: mob_drops }
+  BONE: { buy: 0.3, sell: 0.06, category: mob_drops }
+  STRING: { buy: 0.3, sell: 0.06, category: mob_drops }
+  SPIDER_EYE: { buy: 0.5, sell: 0.1, category: mob_drops }
+  GUNPOWDER: { buy: 1.0, sell: 0.2, category: mob_drops }
+  ENDER_PEARL: { buy: 5.0, sell: 1.0, category: mob_drops }
+  SLIME_BALL: { buy: 2.0, sell: 0.4, category: mob_drops }
+  LEATHER: { buy: 1.0, sell: 0.2, category: mob_drops }
+  FEATHER: { buy: 0.2, sell: 0.04, category: mob_drops }
+  BLAZE_ROD: { buy: 5.0, sell: 1.0, category: mob_drops }
+  GHAST_TEAR: { buy: 20.0, sell: 4.0, category: mob_drops }
+  MAGMA_CREAM: { buy: 2.0, sell: 0.4, category: mob_drops }
+
+  # Combat
+  IRON_SWORD: { buy: 15.0, sell: 3.0, category: combat }
+  DIAMOND_SWORD: { buy: 150.0, sell: 30.0, category: combat }
+  BOW: { buy: 10.0, sell: 2.0, category: combat }
+  ARROW: { buy: 0.5, sell: 0.1, category: combat }
+  SHIELD: { buy: 20.0, sell: 4.0, category: combat }
+  CROSSBOW: { buy: 25.0, sell: 5.0, category: combat }
+  IRON_HELMET: { buy: 25.0, sell: 5.0, category: combat }
+  IRON_CHESTPLATE: { buy: 40.0, sell: 8.0, category: combat }
+  IRON_LEGGINGS: { buy: 35.0, sell: 7.0, category: combat }
+  IRON_BOOTS: { buy: 20.0, sell: 4.0, category: combat }
+
+  # Mining
+  COAL: { buy: 1.0, sell: 0.2, category: mining }
+  IRON_INGOT: { buy: 5.0, sell: 1.0, category: mining }
+  GOLD_INGOT: { buy: 10.0, sell: 2.0, category: mining }
+  DIAMOND: { buy: 50.0, sell: 10.0, category: mining }
+  EMERALD: { buy: 20.0, sell: 4.0, category: mining }
+  LAPIS_LAZULI: { buy: 2.0, sell: 0.4, category: mining }
+  REDSTONE: { buy: 1.0, sell: 0.2, category: mining }
+  AMETHYST_SHARD: { buy: 5.0, sell: 1.0, category: mining }
+  COPPER_INGOT: { buy: 2.0, sell: 0.4, category: mining }
+  RAW_IRON: { buy: 4.0, sell: 0.8, category: mining }
+  RAW_GOLD: { buy: 8.0, sell: 1.6, category: mining }
+
+  # Nether
+  NETHERRACK: { buy: 0.1, sell: 0.02, category: nether }
+  SOUL_SAND: { buy: 0.5, sell: 0.1, category: nether }
+  SOUL_SOIL: { buy: 0.5, sell: 0.1, category: nether }
+  GLOWSTONE_DUST: { buy: 1.0, sell: 0.2, category: nether }
+  NETHER_QUARTZ: { buy: 1.0, sell: 0.2, category: nether }
+  MAGMA_BLOCK: { buy: 1.0, sell: 0.2, category: nether }
+  ANCIENT_DEBRIS: { buy: 150.0, sell: 30.0, category: nether }
+  NETHERITE_INGOT: { buy: 500.0, sell: 100.0, category: nether }
+  BASALT: { buy: 0.2, sell: 0.04, category: nether }
+  BLACKSTONE: { buy: 0.2, sell: 0.04, category: nether }
+
+  # End
+  END_STONE: { buy: 0.2, sell: 0.04, category: end }
+  CHORUS_FRUIT: { buy: 1.0, sell: 0.2, category: end }
+  SHULKER_SHELL: { buy: 100.0, sell: 20.0, category: end }
+  ELYTRA: { buy: 5000.0, sell: 1000.0, category: end, buy_enabled: false }
+  DRAGON_BREATH: { buy: 50.0, sell: 10.0, category: end }
+  PURPUR_BLOCK: { buy: 1.0, sell: 0.2, category: end }
+  END_STONE_BRICKS: { buy: 0.5, sell: 0.1, category: end }
+
+  # Redstone
+  PISTON: { buy: 10.0, sell: 2.0, category: redstone }
+  STICKY_PISTON: { buy: 15.0, sell: 3.0, category: redstone }
+  OBSERVER: { buy: 10.0, sell: 2.0, category: redstone }
+  HOPPER: { buy: 30.0, sell: 6.0, category: redstone }
+  REPEATER: { buy: 5.0, sell: 1.0, category: redstone }
+  COMPARATOR: { buy: 8.0, sell: 1.6, category: redstone }
+  DISPENSER: { buy: 10.0, sell: 2.0, category: redstone }
+  DROPPER: { buy: 5.0, sell: 1.0, category: redstone }
+  REDSTONE_TORCH: { buy: 1.0, sell: 0.2, category: redstone }
+  LEVER: { buy: 0.5, sell: 0.1, category: redstone }
+
+  # Brewing
+  BREWING_STAND: { buy: 20.0, sell: 4.0, category: brewing }
+  GLASS_BOTTLE: { buy: 1.0, sell: 0.2, category: brewing }
+  NETHER_WART: { buy: 1.0, sell: 0.2, category: brewing }
+  BLAZE_POWDER: { buy: 2.5, sell: 0.5, category: brewing }
+  FERMENTED_SPIDER_EYE: { buy: 5.0, sell: 1.0, category: brewing }
+  GLISTERING_MELON_SLICE: { buy: 5.0, sell: 1.0, category: brewing }
+  GOLDEN_CARROT: { buy: 5.0, sell: 1.0, category: brewing }
+  MAGMA_CREAM: { buy: 2.0, sell: 0.4, category: brewing }
+  PHANTOM_MEMBRANE: { buy: 10.0, sell: 2.0, category: brewing }
+  RABBIT_FOOT: { buy: 15.0, sell: 3.0, category: brewing }
+
+  # Transportation
+  RAIL: { buy: 2.0, sell: 0.4, category: transportation }
+  POWERED_RAIL: { buy: 10.0, sell: 2.0, category: transportation }
+  DETECTOR_RAIL: { buy: 5.0, sell: 1.0, category: transportation }
+  ACTIVATOR_RAIL: { buy: 5.0, sell: 1.0, category: transportation }
+  MINECART: { buy: 20.0, sell: 4.0, category: transportation }
+  CHEST_MINECART: { buy: 30.0, sell: 6.0, category: transportation }
+  FURNACE_MINECART: { buy: 30.0, sell: 6.0, category: transportation }
+  SADDLE: { buy: 100.0, sell: 20.0, category: transportation }
+  CARROT_ON_A_STICK: { buy: 5.0, sell: 1.0, category: transportation }
+  ELYTRA: { buy: 5000.0, sell: 1000.0, category: transportation, buy_enabled: false }
+
+  # Miscellaneous
+  CHEST: { buy: 2.0, sell: 0.4, category: misc }
+  CRAFTING_TABLE: { buy: 1.0, sell: 0.2, category: misc }
+  FURNACE: { buy: 2.0, sell: 0.4, category: misc }
+  ENDER_CHEST: { buy: 200.0, sell: 40.0, category: misc }
+  ANVIL: { buy: 150.0, sell: 30.0, category: misc }
+  ENCHANTING_TABLE: { buy: 250.0, sell: 50.0, category: misc }
+  NAME_TAG: { buy: 50.0, sell: 10.0, category: misc }
+  LEAD: { buy: 5.0, sell: 1.0, category: misc }
+  BUCKET: { buy: 15.0, sell: 3.0, category: misc }
+  WATER_BUCKET: { buy: 20.0, sell: 4.0, category: misc }
+  LAVA_BUCKET: { buy: 30.0, sell: 6.0, category: misc }
