@@ -1,0 +1,40 @@
+name: LandClaim
+version: '1.0.0'
+main: com.example.landclaim.ClaimPlugin
+api-version: '1.20'
+authors: [YourName]
+description: Land claiming with a fully configurable consent-based Team War system.
+softdepend: [Vault]
+
+commands:
+  claim:
+    description: Claim/manage land claims.
+    usage: /claim <create|remove|trust|untrust|info>
+  team:
+    description: Team management.
+    usage: /team <create|invite|join|leave|kick>
+  teamadmin:
+    description: Admin team controls.
+    usage: /teamadmin <maxsize|friendlyfire|rename>
+    permission: landclaim.admin.team
+  war:
+    description: Team War system.
+    usage: /war <declare|accept|decline|status|editor>
+  waradmin:
+    description: Direct config-key setter, mirrors the GUI.
+    usage: /waradmin set <key> <value>
+    permission: landclaim.admin.editor
+  autofill:
+    description: Shows command autofill help.
+    usage: /autofill
+
+permissions:
+  landclaim.admin.editor:
+    description: Access to /war editor GUI and /waradmin
+    default: op
+  landclaim.admin.team:
+    description: Access to /teamadmin
+    default: op
+  landclaim.claim:
+    description: Base claiming permission
+    default: true
