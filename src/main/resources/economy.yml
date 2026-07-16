@@ -1,0 +1,18 @@
+taxes:
+  buy: 0.05
+  sell: 0.10
+
+dynamic-pricing:
+  enabled: true
+  modifier: 0.001
+  min-price-multiplier: 0.1
+
+limits:
+  max-hourly-generation: 50000.0
+  bulk-sell-threshold: 64
+  bulk-sell-penalty: 0.95
+
+daily-adjustment:
+  enabled: true
+  reset-time: "00:00"
+  decay-rate: 0.05
