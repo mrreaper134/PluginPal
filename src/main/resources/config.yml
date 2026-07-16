@@ -1,0 +1,30 @@
+# Shop Main Configuration
+# Designed for Paper 1.21.x
+
+settings:
+  prefix: "&8[&bShop&8] "
+  language: "en"
+  debug: false
+
+gui:
+  main-menu-title: "&8Shop - Categories"
+  category-view-title: "&8Shop - %category%"
+  item-preview-title: "&8Shop - %item%"
+  filler-item: GRAY_STAINED_GLASS_PANE
+  soft-colors: true
+  animations: true
+
+features:
+  search: true
+  favorites: true
+  history: true
+  quick-buy: true
+  quick-sell: true
+  bulk-selling: true
+  confirmation-menus: true
+
+hooks:
+  vault: true
+  placeholderapi: true
+  essentials: true
+  cmi: true
