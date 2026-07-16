@@ -1,0 +1,53 @@
+categories:
+  blocks:
+    name: "&b&lBlocks"
+    icon: GRASS_BLOCK
+    slot: 10
+  decoration:
+    name: "&e&lDecoration"
+    icon: PEONY
+    slot: 11
+  farming:
+    name: "&a&lFarming"
+    icon: IRON_HOE
+    slot: 12
+  food:
+    name: "&6&lFood"
+    icon: COOKED_BEEF
+    slot: 13
+  mob_drops:
+    name: "&c&lMob Drops"
+    icon: BONE
+    slot: 14
+  combat:
+    name: "&4&lCombat"
+    icon: DIAMOND_SWORD
+    slot: 15
+  mining:
+    name: "&7&lMining"
+    icon: DIAMOND_PICKAXE
+    slot: 16
+  nether:
+    name: "&c&lNether"
+    icon: NETHERRACK
+    slot: 19
+  end:
+    name: "&d&lEnd"
+    icon: END_STONE
+    slot: 20
+  redstone:
+    name: "&4&lRedstone"
+    icon: REDSTONE
+    slot: 21
+  brewing:
+    name: "&d&lBrewing"
+    icon: BREWING_STAND
+    slot: 22
+  transportation:
+    name: "&b&lTransportation"
+    icon: MINECART
+    slot: 23
+  misc:
+    name: "&f&lMiscellaneous"
+    icon: CHEST
+    slot: 24

@@ -1,0 +1,95 @@
+name: Shop
+version: 1.1.0
+main: im.manus.smartshop.SmartShop
+api-version: '1.20'
+author: Manus
+description: A production-ready Minecraft plugin for Paper 1.21.x with a balanced, anti-inflation economy and in-game shop editor.
+depend: [Vault]
+commands:
+  shop:
+    description: Main command for SmartShop
+    usage: /<command> [reload|editor|sell]
+    aliases: [ss, smartshop]
+  sellgui:
+    description: Open the bulk sell interface
+    usage: /<command>
+    aliases: [sell]
+  shopeditor:
+    description: Open the in-game shop editor
+    usage: /<command>
+    aliases: [sedit]
+  eco:
+    description: Manage player balances
+    usage: /<command> <give|set|remove|reset> <player> [amount]
+    aliases: [economy]
+  pay:
+    description: Pay another player
+    usage: /<command> <player> <amount>
+  bal:
+    description: Check your balance or another player's
+    usage: /<command> [player]
+    aliases: [balance, money]
+  baltop:
+    description: View the richest players on the server
+    usage: /<command> [page]
+    aliases: [balancetop, moneytop]
+  trade:
+    description: Trade items and money with another player
+    usage: /<command> <player> | accept <player> | deny <player> | cancel
+permissions:
+  smartshop.*:
+    description: Wildcard permission for SmartShop
+    default: op
+    children:
+      smartshop.use: true
+      smartshop.sell: true
+      smartshop.sellall: true
+      smartshop.admin: true
+      smartshop.reload: true
+      smartshop.editor: true
+      smartshop.discount.vip: true
+      smartshop.discount.mvp: true
+      smartshop.tax.bypass: true
+      smartshop.eco: true
+      smartshop.pay: true
+      smartshop.bal.others: true
+      smartshop.trade: true
+  smartshop.use:
+    description: Access the main shop menu
+    default: true
+  smartshop.sell:
+    description: Sell items to the shop
+    default: true
+  smartshop.sellall:
+    description: Use the /shop sellall command
+    default: true
+  smartshop.admin:
+    description: Full administrative access
+    default: op
+  smartshop.reload:
+    description: Reload the plugin configuration
+    default: op
+  smartshop.editor:
+    description: Access the in-game shop editor (/shopeditor)
+    default: op
+  smartshop.discount.vip:
+    description: 5% discount for VIP players
+    default: false
+  smartshop.discount.mvp:
+    description: 10% discount for MVP players
+    default: false
+  smartshop.tax.bypass:
+    description: Bypass sell and buy taxes
+    default: false
+  smartshop.eco:
+    description: Give, set, remove, or reset player balances
+    default: op
+  smartshop.pay:
+    description: Pay other players
+    default: true
+  smartshop.bal.others:
+    description: Check other players' balances
+    default: op
+  smartshop.trade:
+    description: Trade items and money with other players
+    default: true
