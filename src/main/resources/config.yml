@@ -1,0 +1,76 @@
+# =====================================================================
+#  LandClaim configuration
+#  Every value here is mirrored 1:1 by /war editor and /waradmin set.
+#  DO NOT hand-edit while the server is running unless you intend to
+#  call /waradmin reload afterwards - the plugin treats this file as
+#  the source of truth and rewrites it whenever a value changes
+#  in-game, preserving comments via a custom YAML writer.
+# =====================================================================
+
+storage:
+  # sqlite | mysql
+  type: sqlite
+  mysql:
+    host: localhost
+    port: 3306
+    database: landclaim
+    username: root
+    password: ""
+    useSSL: false
+    pool-size: 10
+
+claims:
+  # Item used to create/resize claims by clicking corners
+  tool-material: GOLDEN_SHOVEL
+  # Claim blocks earned per hour of /played time
+  blocks-per-hour: 100
+  # Starting claim blocks for brand-new players
+  starting-blocks: 200
+  min-claim-size: 25          # smallest allowed claim area (blocks^2)
+  max-claim-size: 250000      # largest allowed claim area (blocks^2)
+  min-claim-dimension: 5      # smallest single side length
+
+teams:
+  max-size: 8
+  friendly-fire: false
+  # Minimum members required before a team can declare/accept a war
+  min-members-for-war: 1
+
+war:
+  # Vault currency cost to declare a war (0 disables currency cost)
+  declaration-cost-currency: 0.0
+  # Claim-blocks cost to declare a war (0 disables blocks cost)
+  declaration-cost-claimblocks: 0
+  # Seconds the defender has to respond to a challenge before auto-decline
+  consent-timeout-seconds: 60
+  # Warmup ("prepare") phase length, in minutes, before combat opens
+  prepare-duration-minutes: 30
+  # Length of the active combat phase, in minutes
+  active-duration-minutes: 120
+  # Show the countdown as an action bar to both sides during prepare phase
+  show-actionbar-countdown: true
+  # Broadcast prepare-phase countdown to team chat on login
+  announce-countdown-on-login: true
+
+  # DISABLE_PROTECTION or TEMPORARY_TRUST
+  behavior-mode: TEMPORARY_TRUST
+  # Trust level granted to attackers under TEMPORARY_TRUST mode
+  # Options: NONE, ACCESS, CONTAINER, BUILD
+  temp-trust-level: CONTAINER
+  # Roll back blocks broken/placed during the war once it ends
+  rollback-blocks-on-end: true
+
+  victory:
+    # Collective kills the attacking team needs to win
+    attacker-kills-required: 10
+    # Collective kills the defending team needs to win to end the war early
+    defender-kills-required: 15
+    # Block type that, if broken, instantly wins the war for attackers
+    war-core-block: RESPAWN_ANCHOR
+    # If true, defenders automatically win once active-duration elapses
+    # with no war-core destroyed and kill target unmet
+    defender-wins-on-timeout: true
+
+gui:
+  editor-title: "&8&lWar & Claim Editor"
+  confirm-destructive-actions: true
