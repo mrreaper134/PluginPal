@@ -1,0 +1,25 @@
+# --- LANDWARCLAIM GLOBAL CONFIGURATION ---
+# Every property can be configured dynamically through /war editor and is serialized live.
+
+general:
+  claim-tool-item: "GOLDEN_SHOVEL"
+  claim-blocks-accrual-rate: 10
+  min-claim-size: 16
+  max-claim-size: 256
+
+team:
+  max-size: 10
+  friendly-fire: false
+
+war:
+  declaration-cost: 500
+  consent-timeout-seconds: 60
+  prepare-duration-seconds: 120
+  war-active-duration-seconds: 1800
+  # Supported: DISABLE_PROTECTION , TEMPORARY_TRUST
+  behavior-mode: "DISABLE_PROTECTION"
+  # Supported: ACCESS , CONTAINER , BUILD (only matters if war-behavior-mode is TEMPORARY_TRUST)
+  temporary-trust-level: "CONTAINER"
+  rollback-blocks-after-war: true
+  kills-required-to-win: 10
+  war-core-block-type: "OBSIDIAN"

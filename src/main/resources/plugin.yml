@@ -1,0 +1,35 @@
+name: LandWarClaim
+version: 1.0.0
+main: com.example.landwarclaim.LandWarClaim
+api-version: 1.20
+author: Scholar
+description: Premium land claiming, teams, and consent-based customizable GvG/War systems.
+commands:
+  team:
+    description: Team management commands
+    usage: /team [create|invite|join|leave|kick]
+  teamadmin:
+    description: Admin team overrides and configurations
+    permission: landclaim.admin.teams
+    usage: /teamadmin [maxsize|friendlyfire|rename]
+  claim:
+    description: Claim lands
+    usage: /claim [create|delete|info]
+  war:
+    description: Declare war or edit global war mechanics
+    usage: /war [declare|accept|decline|editor]
+  waradmin:
+    description: Command-line dynamic overrides for configs
+    permission: landclaim.admin.commands
+    usage: /waradmin set <key> <value>
+permissions:
+  landclaim.admin.editor:
+    description: Allows accessing the in-game GUI war configs editor
+    default: op
+  landclaim.admin.teams:
+    description: Override team limits and parameters
+    default: op
+  landclaim.admin.commands:
+    description: Manipulate global variables
+    default: op
+softdepend: [Vault]
