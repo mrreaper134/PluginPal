@@ -1,0 +1,38 @@
+layouts:
+  main-menu:
+    size: 54
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+    buttons:
+      search:
+        material: COMPASS
+        name: "&e&lSearch Items"
+        slot: 49
+      favorites:
+        material: NETHER_STAR
+        name: "&6&lYour Favorites"
+        slot: 48
+      history:
+        material: BOOK
+        name: "&f&lRecent Purchases"
+        slot: 50
+
+  category-view:
+    size: 54
+    back-button:
+      material: ARROW
+      name: "&c&lBack"
+      slot: 45
+    home-button:
+      material: BARRIER
+      name: "&4&lClose"
+      slot: 49
+    next-page:
+      material: PAPER
+      name: "&7Next Page"
+      slot: 53
+    prev-page:
+      material: PAPER
+      name: "&7Previous Page"
+      slot: 45
