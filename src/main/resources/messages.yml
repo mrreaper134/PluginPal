@@ -1,0 +1,16 @@
+messages:
+  no-permission: "&cYou do not have permission to perform this action!"
+  only-players: "&cThis command can only be executed by players."
+  reload-success: "&aPlugin configuration reloaded successfully!"
+  
+  shop:
+    buy-success: "&aSuccessfully purchased %amount%x %item% for %price%!"
+    sell-success: "&aSuccessfully sold %amount%x %item% for %price%!"
+    insufficient-funds: "&cYou do not have enough money! Required: %price%"
+    insufficient-items: "&cYou do not have enough items to sell!"
+    inventory-full: "&cYour inventory is full!"
+    
+  admin:
+    price-updated: "&aPrice for %item% updated to %price%."
+    category-created: "&aCategory %category% has been created."
+    item-added: "&aItem %item% added to category %category%."
