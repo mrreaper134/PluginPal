@@ -1,0 +1,28 @@
+permissions:
+  smartshop.use:
+    description: "Access the main shop menu"
+    default: true
+  smartshop.sell:
+    description: "Sell items to the shop"
+    default: true
+  smartshop.sellall:
+    description: "Use the /shop sellall command"
+    default: true
+  smartshop.admin:
+    description: "Full administrative access"
+    default: op
+  smartshop.reload:
+    description: "Reload the plugin configuration"
+    default: op
+  smartshop.editor:
+    description: "Access the in-game shop editor"
+    default: op
+  smartshop.discount.vip:
+    description: "5% discount for VIP players"
+    default: false
+  smartshop.discount.mvp:
+    description: "10% discount for MVP players"
+    default: false
+  smartshop.tax.bypass:
+    description: "Bypass sell and buy taxes"
+    default: false
