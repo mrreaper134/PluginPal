@@ -1,0 +1,8 @@
+# CustomBossPlugin global settings
+economy:
+  enabled: true              # requires Vault + an economy plugin
+broadcast:
+  on-spawn: true
+  on-death: true
+messages:
+  prefix: "&8[&cCustomBoss&8] &r"
